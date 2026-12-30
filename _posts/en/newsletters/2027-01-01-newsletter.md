@@ -7,7 +7,14 @@ type: newsletter
 layout: newsletter
 lang: en
 ---
-FIXME:bitschmidty
+This week's newsletter describes a draft BIP for FROST signing fields in PSBTs,
+summarizes an ecash design that lets users withdraw their bitcoin without the
+mint's cooperation, looks at a way to protect spends from quantum computers
+without a soft fork, and links to a draft BIP for proving that a transaction and
+its witness are in a block. Also included are our regular sections summarizing
+proposals and discussion about changing Bitcoin's consensus rules, announcing
+new releases and release candidates, and describing notable changes to popular
+Bitcoin infrastructure software.
 
 ## News
 
