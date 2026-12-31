@@ -411,9 +411,7 @@ proposals it describes._
     opcodes, leaf `0xc0` remains available unmodified in P2MR, key length
     determines key type, and a script can require any combination of keys
     without explicit hybrid key types.
-    The draft charges 201 units for a P-521 check, says a block full of them can
-    take 20% to 50% longer to validate than one full of BIP340 checks, and comes
-    with test vectors and a Bitcoin Core implementation.
+    The draft comes with test vectors and a Bitcoin Core implementation.
 
     - *Standalone secp256k1 and spend-time choice:* O'Beirne's economical mode
       was a
